@@ -6,12 +6,24 @@
   <meta name="description" content="Índice de las aplicaciones web de Antonio Moles, reunidas bajo apps.laurafernandezenfermeria.com.">
   <title>Apps — laurafernandezenfermeria.com</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="hero">
-    <p class="eyebrow">apps.laurafernandezenfermeria.com</p>
-    <h1>Apps</h1>
-    <p class="lede">Las aplicaciones web de Antonio Moles, reunidas en un solo lugar. Cada tarjeta te lleva a la app, que vive en su propia subruta de este subdominio.</p>
+    <div class="aurora" aria-hidden="true"><span class="aurora-blob blob-a"></span><span class="aurora-blob blob-b"></span><span class="aurora-blob blob-c"></span></div>
+    <div class="hero-inner">
+      <p class="eyebrow">apps.laurafernandezenfermeria.com</p>
+      <h1>Apps</h1>
+      <p class="lede">Las aplicaciones web de Antonio Moles, reunidas en un solo lugar. Cada tarjeta te lleva a la app, que vive en su propia subruta de este subdominio.</p>
+      <nav class="filters" aria-label="Filtrar aplicaciones">
+        <button type="button" class="chip-filter is-active" data-filter="all" aria-pressed="true">Todas</button>
+        <button type="button" class="chip-filter" data-filter="vivo" aria-pressed="false"><span class="dot dot-vivo" aria-hidden="true"></span>En vivo</button>
+        <button type="button" class="chip-filter" data-filter="migrando" aria-pressed="false">Migrando</button>
+        <button type="button" class="chip-filter" data-filter="pronto" aria-pressed="false">Próximamente</button>
+        <button type="button" class="chip-filter" data-filter="lab" aria-pressed="false">Laboratorio</button>
+      </nav>
+      <p class="filter-count" id="filter-count" aria-live="polite">11 aplicaciones y demos</p>
+    </div>
   </header>
 
   <main>
@@ -19,43 +31,58 @@
       <h2 id="titulo-apps">Aplicaciones</h2>
       <div class="grid">
 
-        <article class="card">
+        <article class="card" data-section="apps" data-status="migrando" data-url="https://apps.laurafernandezenfermeria.com/meridiano-cero/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
           <h3>Meridiano-cero</h3>
           <p>Juego de investigación en el que juegas con tu propio modelo de lenguaje local.</p>
           <p><span class="badge badge-migrando">Migrando</span></p>
-          <p><a class="button" href="/meridiano-cero/">Abrir Meridiano-cero</a></p>
+          <p class="actions"><a class="button" href="/meridiano-cero/">Abrir Meridiano-cero</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p class="actual">Mientras tanto: <a href="https://meridianocero.laurafernandezenfermeria.com">meridianocero.laurafernandezenfermeria.com</a></p>
         </article>
 
-        <article class="card">
+        <article class="card" data-section="apps" data-status="pronto" data-url="https://apps.laurafernandezenfermeria.com/retaton/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
           <h3>Retaton</h3>
           <p>Interacción en directo con la audiencia.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button" href="/retaton/">Abrir Retaton</a></p>
+          <p class="actions"><a class="button" href="/retaton/">Abrir Retaton</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p class="actual">Mientras tanto: <a href="https://retaton.laurafernandezenfermeria.com">retaton.laurafernandezenfermeria.com</a></p>
         </article>
 
-        <article class="card">
+        <article class="card" data-section="apps" data-status="pronto" data-url="https://apps.laurafernandezenfermeria.com/listacompra/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
           <h3>listaCompra</h3>
           <p>Lista de la compra compartida.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button" href="/listacompra/">Abrir listaCompra</a></p>
+          <p class="actions"><a class="button" href="/listacompra/">Abrir listaCompra</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p class="actual">Mientras tanto: <a href="https://listacompra.laurafernandezenfermeria.com">listacompra.laurafernandezenfermeria.com</a></p>
         </article>
 
-        <article class="card">
+        <article class="card" data-section="apps" data-status="pronto" data-url="https://apps.laurafernandezenfermeria.com/laural/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
           <h3>Laural</h3>
           <p>Sincronización del terminal Laural.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button" href="/laural/">Abrir Laural</a></p>
+          <p class="actions"><a class="button" href="/laural/">Abrir Laural</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p class="actual">Mientras tanto: <a href="https://sync.laurafernandezenfermeria.com">sync.laurafernandezenfermeria.com</a></p>
         </article>
 
-        <article class="card">
+        <article class="card" data-section="apps" data-status="vivo" data-url="https://apps.laurafernandezenfermeria.com/mapamental/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          </div>
           <h3>MapaMental</h3>
           <p>Escribe una idea en una frase y la IA la convierte en un mapa mental editable, con exportación y presentación a pantalla completa.</p>
-          <p><span class="badge">En vivo</span></p>
-          <p><a class="button" href="/mapamental/">Abrir MapaMental</a></p>
+          <p><span class="badge badge-vivo"><span class="dot dot-vivo" aria-hidden="true"></span>En vivo</span></p>
+          <p class="actions"><a class="button" href="/mapamental/">Abrir MapaMental</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p class="actual">Código: <a href="https://github.com/elkangri23/MapaMental">elkangri23/MapaMental</a></p>
         </article>
 
@@ -67,52 +94,71 @@
       <p class="section-intro">Proyectos pequeños y demostraciones que todavía no están publicados como aplicaciones. Su código está en GitHub.</p>
       <div class="grid">
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="pronto" data-url="https://github.com/elkangri23/bandeja-de-lectura">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          </div>
           <h3>bandeja-de-lectura</h3>
           <p>Extensión de navegador para guardar lecturas de forma local.</p>
           <p><span class="badge">Próximamente</span> <span class="tag">Plugin de Chrome</span></p>
-          <p><a class="button button-secondary" href="https://github.com/elkangri23/bandeja-de-lectura">Ver en GitHub</a></p>
+          <p class="actions"><a class="button button-secondary" href="https://github.com/elkangri23/bandeja-de-lectura">Ver en GitHub</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
         </article>
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="vivo" data-url="https://apps.laurafernandezenfermeria.com/sala-de-espera-virtual/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
           <h3>sala-de-espera-virtual</h3>
           <p>Demostración de sala de espera virtual: colas, admisión controlada y pruebas de carga.</p>
-          <p><span class="badge">En vivo</span></p>
-          <p><a class="button" href="/sala-de-espera-virtual/">Abrir demo</a></p>
+          <p><span class="badge badge-vivo"><span class="dot dot-vivo" aria-hidden="true"></span>En vivo</span></p>
+          <p class="actions"><a class="button" href="/sala-de-espera-virtual/">Abrir demo</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p><a class="button button-secondary" href="https://github.com/elkangri23/sala-de-espera-virtual">Ver en GitHub</a></p>
         </article>
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="pronto" data-url="https://github.com/elkangri23/chatarra-espacial">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+          </div>
           <h3>chatarra-espacial</h3>
           <p>Juego 2D de exploración y extracción espacial, con partidas cortas, riesgo y progresión.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button button-secondary" href="https://github.com/elkangri23/chatarra-espacial">Ver en GitHub</a></p>
+          <p class="actions"><a class="button button-secondary" href="https://github.com/elkangri23/chatarra-espacial">Ver en GitHub</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
         </article>
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="pronto" data-url="https://github.com/elkangri23/app-offline-sincronizada">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+          </div>
           <h3>app-offline-sincronizada</h3>
           <p>Demostración web y Tauri local-first: trabajar sin conexión y sincronizar los cambios.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button button-secondary" href="https://github.com/elkangri23/app-offline-sincronizada">Ver en GitHub</a></p>
+          <p class="actions"><a class="button button-secondary" href="https://github.com/elkangri23/app-offline-sincronizada">Ver en GitHub</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
         </article>
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="vivo" data-url="https://apps.laurafernandezenfermeria.com/mini-central-energia/">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
           <h3>mini-central-energia</h3>
           <p>Demostración local de telemetría energética simulada con pub/sub y MQTT.</p>
-          <p><span class="badge">En vivo</span></p>
-          <p><a class="button" href="/mini-central-energia/">Abrir demo</a></p>
+          <p><span class="badge badge-vivo"><span class="dot dot-vivo" aria-hidden="true"></span>En vivo</span></p>
+          <p class="actions"><a class="button" href="/mini-central-energia/">Abrir demo</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
           <p><a class="button button-secondary" href="https://github.com/elkangri23/mini-central-energia">Ver en GitHub</a></p>
         </article>
 
-        <article class="card card-lab">
+        <article class="card card-lab" data-section="lab" data-status="pronto" data-url="https://github.com/elkangri23/almacen-de-movimientos">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
           <h3>almacen-de-movimientos</h3>
           <p>Demostración de inventario con event sourcing, replay y proyecciones.</p>
           <p><span class="badge">Próximamente</span></p>
-          <p><a class="button button-secondary" href="https://github.com/elkangri23/almacen-de-movimientos">Ver en GitHub</a></p>
+          <p class="actions"><a class="button button-secondary" href="https://github.com/elkangri23/almacen-de-movimientos">Ver en GitHub</a><button type="button" class="button button-ghost button-copy">Copiar enlace</button></p>
         </article>
 
       </div>
       <p class="section-intro">El paraguas de todos ellos es <a href="https://github.com/elkangri23/laboratorio-de-aprendizaje">laboratorio-de-aprendizaje</a>, el laboratorio de proyectos pequeños para aprender arquitecturas, patrones y tecnologías.</p>
+      <p class="no-results" id="no-results" hidden>Nada coincide con ese filtro. Prueba con «Todas».</p>
     </section>
   </main>
 
