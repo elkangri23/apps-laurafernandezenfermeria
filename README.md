@@ -1,0 +1,3 @@
+# apps-laurafernandezenfermeria
+
+Landing estática (sin paso de compilación: `index.html` + `style.css`) del índice de aplicaciones de Antonio Moles reunidas bajo [apps.laurafernandezenfermeria.com](https://apps.laurafernandezenfermeria.com): Meridiano-cero, Retaton, listaCompra y Laural, con sus enlaces actuales mientras se completa la migración desde sus subdominios, más una sección de Laboratorio con los proyectos de demostración que todavía no están publicados como aplicaciones. El despliegue en el VPS se hace copiando estos archivos al vhost de `apps.`; este repositorio solo guarda la página.

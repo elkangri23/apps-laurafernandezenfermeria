@@ -1,0 +1,225 @@
+/* Landing estática de apps.laurafernandezenfermeria.com.
+   Sin dependencias externas: sin fuentes ni CDN, para cargar rápido. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #1c2733;
+  --muted: #4d5d6b;
+  --accent: #0b5fa5;
+  --accent-dark: #084a82;
+  --surface: #ffffff;
+  --surface-muted: #f2f5f7;
+  --border: #d7dee4;
+  --badge-bg: #e8eef3;
+  --badge-ink: #33475a;
+  --badge-migrando-bg: #fff3d6;
+  --badge-migrando-ink: #6b4e00;
+  --tag-bg: #e2ecf5;
+  --tag-ink: #144a73;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--surface-muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-dark);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Hero */
+
+.hero {
+  background: var(--ink);
+  color: #ffffff;
+  padding: 3rem 1.25rem 2.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  color: #b9c9d6;
+}
+
+.hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.lede {
+  max-width: 38rem;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  color: #dbe5ec;
+}
+
+/* Contenido */
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 1rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.section-intro {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+
+.card p {
+  margin: 0;
+}
+
+.card .actual {
+  font-size: 0.875rem;
+  color: var(--muted);
+  overflow-wrap: break-word;
+}
+
+.card-lab {
+  background: #fbfcfd;
+}
+
+/* Insignias */
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--badge-bg);
+  color: var(--badge-ink);
+}
+
+.badge-migrando {
+  background: var(--badge-migrando-bg);
+  color: var(--badge-migrando-ink);
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--tag-bg);
+  color: var(--tag-ink);
+}
+
+/* Botones */
+
+.button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--accent-dark);
+  color: #ffffff;
+}
+
+.button-secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.button-secondary:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Pie */
+
+footer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 2.5rem;
+  color: var(--muted);
+}
+
+footer p {
+  margin: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+@media (max-width: 30rem) {
+  .hero {
+    padding: 2.25rem 1rem 2rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .lede {
+    font-size: 1rem;
+  }
+}
